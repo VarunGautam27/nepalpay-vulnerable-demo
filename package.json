@@ -1,0 +1,38 @@
+{
+  "name": "nepalpay-frontend",
+  "version": "1.0.0",
+  "description": "NepalPay FinTech Demo App - Vulnerable Dependencies for SecureChain Testing",
+  "main": "index.js",
+  "dependencies": {
+    "express": "4.16.0",
+    "lodash": "4.17.4",
+    "axios": "0.18.0",
+    "jsonwebtoken": "8.1.0",
+    "bcrypt": "2.0.0",
+    "mongoose": "5.0.0",
+    "body-parser": "1.18.0",
+    "helmet": "3.9.0",
+    "moment": "2.18.0",
+    "underscore": "1.8.0",
+    "jquery": "2.2.0",
+    "marked": "0.3.6",
+    "handlebars": "4.0.11",
+    "minimist": "1.2.0",
+    "serialize-javascript": "1.7.0",
+    "node-fetch": "1.7.3",
+    "debug": "2.6.0",
+    "ms": "2.0.0",
+    "qs": "6.5.1",
+    "tar": "2.2.1"
+  },
+  "devDependencies": {
+    "webpack": "4.0.0",
+    "babel-core": "6.26.0",
+    "mocha": "5.0.0",
+    "eslint": "4.18.0"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "mocha"
+  }
+}

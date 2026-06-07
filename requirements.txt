@@ -1,0 +1,42 @@
+# NepalPay Demo App - Intentionally Vulnerable Dependencies
+# DO NOT USE IN PRODUCTION - For SecureChain demo only
+
+# Web framework - OLD vulnerable version (CVE-2023-30861)
+Flask==2.2.2
+
+# Auth - vulnerable JWT (CVE-2022-21449)
+PyJWT==1.7.1
+
+# HTTP requests - old version with CVEs
+requests==2.18.0
+
+# Data handling - vulnerable versions
+Pillow==9.0.0
+
+# YAML parsing - extremely vulnerable (CVE-2017-18342)
+PyYAML==3.13
+
+# Crypto - old vulnerable version
+cryptography==2.6.1
+
+# Template engine - old Jinja2 (CVE-2020-28493)
+Jinja2==2.10.0
+
+# Database ORM - old SQLAlchemy
+SQLAlchemy==1.3.0
+
+# Password hashing - outdated bcrypt
+bcrypt==3.1.4
+
+# XML parsing - vulnerable to XXE
+lxml==4.1.0
+
+# Serialization - vulnerable pickle usage
+joblib==0.11.0
+
+# Logging - old version
+colorlog==4.0.0
+
+# Utils - deprecated
+six==1.11.0
+python-dateutil==2.6.0
